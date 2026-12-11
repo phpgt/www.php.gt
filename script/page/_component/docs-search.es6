@@ -11,6 +11,7 @@ document.querySelectorAll("docs-search").forEach(element => {
 });
 
 function checkContent() {
+	if(input.closest("docs-search").classList.contains("offline")) return;
 	if(input.value.length >= 2) {
 		input.form.dispatchEvent(new Event("input"));
 	}
@@ -26,6 +27,7 @@ function changeContent() {
 }
 
 function easterEgg() {
+	if(input.closest("docs-search").classList.contains("offline")) return;
 	easterEggCount++;
 
 	if(easterEggCount > 40) {
