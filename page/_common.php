@@ -44,7 +44,7 @@ function go_after(Request $request, Response $response, Uri $uri):void {
 		return;
 	}
 	$path = rtrim($uri->getPath(), "/");
-	$public = ["", "/news", "/releases", "/blueprints", "/contributing", "/help", "/learn", "/legal"];
+	$public = ["", "/news", "/releases", "/blueprints", "/contributing", "/help", "/enterprise", "/legal"];
 	if(!in_array($path, $public, true) && !str_starts_with($path, "/docs/")) {
 		return;
 	}

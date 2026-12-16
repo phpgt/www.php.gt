@@ -1,0 +1,21 @@
+@use "../../node_modules/@phpgt/flair/style/lib/flair";
+
+body.uri--enterprise > main > article form {
+	@extend %p-form-fields;
+	--theme-form-gap: 1.5rem;
+	--theme-field-gap: .5rem;
+	--theme-field-min-width: 16rem;
+	--theme-fieldset-padding: 1.25rem;
+	--theme-actions-padding-block-start: 0;
+	--theme-actions-align: flex-start;
+	margin-block: 2rem;
+
+	fieldset {
+		--theme-form-gap: 1rem;
+	}
+
+	textarea {
+		min-block-size: 10rem;
+		resize: vertical;
+	}
+}
